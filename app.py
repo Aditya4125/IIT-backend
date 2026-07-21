@@ -27,7 +27,9 @@ client = genai.Client(api_key=API_KEY)
 # ----------------------------
 app = FastAPI(
     title="Image QA API",
-    version="1.0"
+    version="1.0",
+    docs_url="/swagger",
+    redoc_url="/redoc",
 )
 
 # ----------------------------
